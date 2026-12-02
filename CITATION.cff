@@ -1,0 +1,33 @@
+cff-version: 1.2.1
+message: "If you use Mesh SLAM, please cite this software and the original KISS-ICP paper."
+title: "Mesh SLAM"
+type: software
+authors:
+  - family-names: Niedźwiedzki
+    given-names: Jakub
+version: 0.1.0
+date-released: 2026-12-02
+repository-code: "https://github.com/JakubRN/Mesh-SLAM"
+license: MIT
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Vizzo
+      given-names: Ignacio
+    - family-names: Guadagnino
+      given-names: Tiziano
+    - family-names: Mersch
+      given-names: Benedikt
+    - family-names: Wiesmann
+      given-names: Louis
+    - family-names: Behley
+      given-names: Jens
+    - family-names: Stachniss
+      given-names: Cyrill
+  title: "KISS-ICP: In Defense of Point-to-Point ICP - Simple, Accurate, and Robust Registration If Done the Right Way"
+  journal: "IEEE Robotics and Automation Letters (RA-L)"
+  volume: 8
+  issue: 2
+  pages: "1029-1036"
+  year: 2023
+  doi: "10.1109/LRA.2023.3236571"
